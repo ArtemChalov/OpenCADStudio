@@ -1,0 +1,28 @@
+_.ZOOM _W _non 0,0 _non 960,420
+_.LINE _non 40,40 _non 100,40 _non 100,80 _U _non 100,100 _C
+_.PLINE _non 200,40 _non 260,40 _non 260,80 _U _non 260,100 _C
+_.PLINE _non 360,40 _non 420,40 _A _non 480,100 _L _non 520,100
+
+_.LINE _non 600,40 _non 660,40
+
+_.LINE  _non 680,100
+
+_.CIRCLE _non 80,210 50
+_.CIRCLE _non 240,210 _D 100
+_.CIRCLE _non 400,210 _D _non 440,240
+_.CIRCLE _2P _non 520,180 _non 600,240
+_.CIRCLE _3P _non 680,180 _non 760,180 _non 720,260
+_.CIRCLE _non 880,210 _non 920,240
+_.LINE _non 40,300 _non 40,400
+
+_.LINE _non 40,300 _non 170,300
+
+_.CIRCLE _TTR 40,330 70,300 30
+_.LINE _non 250,300 _non 250,390
+
+_.LINE _non 250,300 _non 370,300
+
+_.LINE _non 370,300 _non 250,390
+
+_.CIRCLE _3P _TAN 250,330 _TAN 280,300 _TAN 298,354
+_.ZOOM _W _non 0,0 _non 960,420
