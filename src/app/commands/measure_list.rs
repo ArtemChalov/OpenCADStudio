@@ -38,6 +38,11 @@ pub(in crate::app) struct MeasureList {
     places: usize,
 }
 
+// An empty f64 sum is -0.0. Drop its sign before formatting in either unit mode.
+fn normalize_zero(value: f64) -> f64 {
+    if value == 0.0 { 0.0 } else { value }
+}
+
 impl MeasureList {
     /// `value` in the unit to show, rounded for the eye only.
     fn converted(&self, value: f64, power: i32) -> Option<String> {
@@ -48,10 +53,12 @@ impl MeasureList {
     }
 
     pub(super) fn length(&self, value: f64) -> String {
+        let value = normalize_zero(value);
         self.converted(value, 1).unwrap_or_else(|| crate::entities::prompt_values::length(value))
     }
 
     pub(super) fn area(&self, value: f64) -> String {
+        let value = normalize_zero(value);
         self.converted(value, 2).unwrap_or_else(|| crate::entities::prompt_values::area(value))
     }
 
